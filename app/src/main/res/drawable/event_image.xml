@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="180dp"
+    android:viewportWidth="280"
+    android:viewportHeight="180">
+
+    <!-- Background -->
+    <path android:fillColor="#E8EAF6" android:pathData="M0,0 L280,0 L280,180 L0,180 Z"/>
+
+    <!-- Stage -->
+    <path android:fillColor="#3F51B5" android:pathData="M40,130 L240,130 L240,150 L40,150 Z"/>
+
+    <!-- Podium -->
+    <path android:fillColor="#5C6BC0" android:pathData="M120,100 L160,100 L160,130 L120,130 Z"/>
+
+    <!-- Screen/Banner -->
+    <path android:fillColor="#7986CB" android:pathData="M60,40 L220,40 L220,95 L60,95 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M65,45 L215,45 L215,90 L65,90 Z"/>
+
+    <!-- Text on screen -->
+    <path android:fillColor="#3F51B5" android:pathData="M90,60 L190,60 L190,65 L90,65 Z"/>
+    <path android:fillColor="#3F51B5" android:pathData="M100,72 L180,72 L180,77 L100,77 Z"/>
+
+    <!-- Audience dots -->
+    <path android:fillColor="#9E9E9E" android:pathData="M55,165 A5,5 0 1,1 65,165 A5,5 0 1,1 55,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M80,165 A5,5 0 1,1 90,165 A5,5 0 1,1 80,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M105,165 A5,5 0 1,1 115,165 A5,5 0 1,1 105,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M130,165 A5,5 0 1,1 140,165 A5,5 0 1,1 130,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M155,165 A5,5 0 1,1 165,165 A5,5 0 1,1 155,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M180,165 A5,5 0 1,1 190,165 A5,5 0 1,1 180,165 Z"/>
+    <path android:fillColor="#9E9E9E" android:pathData="M205,165 A5,5 0 1,1 215,165 A5,5 0 1,1 205,165 Z"/>
+
+</vector>
